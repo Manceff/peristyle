@@ -4,11 +4,11 @@ Marketplace de location de vêtements entre créateurs, en production sur [peri-
 
 Projet client réalisé pour des étudiants en mode de l'École Duperré.
 
-![Péristyle — page d'accueil](docs/screenshots/peristyle-hero.png)
+![Page d'accueil de Péristyle](docs/screenshots/peristyle-hero.png)
 
 ## Le besoin
 
-Des étudiants de Duperré avaient des armoires pleines de pièces uniques — projets d'école, vêtements de défilé — qui ne sortaient jamais d'un placard. Autour d'eux, d'autres créateurs qui auraient bien aimé porter ces pièces le temps d'un événement.
+Des étudiants de Duperré avaient des armoires pleines de pièces uniques. Des projets d'école, des vêtements de défilé qui ne sortaient jamais d'un placard. Autour d'eux, d'autres créateurs qui auraient bien aimé porter ces pièces le temps d'un événement.
 
 Ils voulaient une plateforme grand public pour louer ces vêtements entre eux, avec gestion des paiements, des cautions et de la messagerie.
 
@@ -22,7 +22,7 @@ Ils voulaient une plateforme grand public pour louer ces vêtements entre eux, a
 
 Le tout en français.
 
-![Péristyle — fiche produit](docs/screenshots/peristyle-detail.png)
+![Fiche produit Péristyle](docs/screenshots/peristyle-detail.png)
 
 ## Stack
 
